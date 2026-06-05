@@ -70,7 +70,6 @@ function createWindow() {
 
   if (process.env.VITE_DEV_SERVER_URL) {
     win.loadURL(process.env.VITE_DEV_SERVER_URL)
-    win.webContents.openDevTools()
   } else {
     win.loadFile(path.join(__dirname, '../dist/index.html'))
   }
@@ -101,6 +100,7 @@ const fileFilters = [
 ]
 
 app.whenReady().then(() => {
+  Menu.setApplicationMenu(null)
   createWindow()
 
   ipcMain.handle('dialog:openFile', async () => {
@@ -187,6 +187,26 @@ app.whenReady().then(() => {
     }
   })
 
+  ipcMain.handle('book:openInWindow', async (_, bookId: string, title: string) => {
+    const bookWin = new BrowserWindow({
+      width: 1024,
+      height: 768,
+      title,
+      webPreferences: {
+        preload: path.join(__dirname, 'preload.js'),
+      },
+    })
+    bookWin.setTitle(title)
+
+    const baseUrl = process.env.VITE_DEV_SERVER_URL
+      ? `${process.env.VITE_DEV_SERVER_URL}`
+      : `file://${path.join(__dirname, '../dist/index.html')}`
+    const separator = baseUrl.includes('?') ? '&' : '?'
+    bookWin.loadURL(`${baseUrl}${separator}bookId=${encodeURIComponent(bookId)}`)
+
+    return true
+  })
+
   ipcMain.handle('window:getState', () => {
     if (!win) return loadWindowState()
     const bounds = win.getBounds()
@@ -200,6 +220,11 @@ app.whenReady().then(() => {
   })
 
   ipcMain.handle('window:saveState', (_, state) => saveWindowState(state))
+  ipcMain.handle('window:toggleDevTools', (event) => {
+    const w = BrowserWindow.fromWebContents(event.sender)
+    if (w) w.webContents.toggleDevTools()
+  })
+
   ipcMain.handle('tray:set', (_, enabled: boolean) => {
     if (enabled && !tray) createTray()
     else if (!enabled && tray) { tray.destroy(); tray = null }

@@ -55,13 +55,6 @@ const EpubRenderer = forwardRef<RendererRef, RendererProps>(function EpubRendere
         bookRef.current = epubBook
         await epubBook.ready
 
-        // Defer locations generation to avoid blocking initial render
-        setTimeout(() => {
-          epubBook.locations.generate(1600).then(() => {
-            if (isMounted) setIsReady(true)
-          }).catch(() => {})
-        }, 0)
-
         if (!viewerRef.current || !isMounted) return
 
         const rendition = epubBook.renderTo(viewerRef.current, {
@@ -87,6 +80,14 @@ const EpubRenderer = forwardRef<RendererRef, RendererProps>(function EpubRendere
         } else {
           await rendition.display()
         }
+
+        // Mark ready AFTER display completes so annotations land on a rendered view
+        if (isMounted) setIsReady(true)
+
+        // Defer locations generation (non-blocking, used for progress display)
+        setTimeout(() => {
+          epubBook.locations.generate(1600).catch(() => {})
+        }, 0)
 
         rendition.on('relocated', (location: any) => {
           if (!isMounted) return
@@ -141,11 +142,84 @@ const EpubRenderer = forwardRef<RendererRef, RendererProps>(function EpubRendere
     }
   }, [props.book.filePath])
 
+  // Sync annotations — epub.js uses SVG attributes (fill/stroke), not CSS
+  const appliedAnnotationKeys = useRef<Set<string>>(new Set())
+  useEffect(() => {
+    const r = renditionRef.current
+    if (!r) return
+    const makeKey = (a: { cfi: string; type: string }) => `${a.cfi}|||${a.type}`
+    const currentKeys = new Set(props.annotations.map(makeKey))
+    // Remove annotations that no longer exist
+    appliedAnnotationKeys.current.forEach((key) => {
+      if (!currentKeys.has(key)) {
+        const idx = key.lastIndexOf('|||')
+        const cfi = key.slice(0, idx)
+        const type = key.slice(idx + 3)
+        try { r.annotations.remove(cfi, type) } catch {}
+      }
+    })
+    // Add new annotations
+    props.annotations.forEach((a) => {
+      const key = makeKey(a)
+      if (!appliedAnnotationKeys.current.has(key)) {
+        try {
+          // epub.js highlight uses SVG: { fill, fill-opacity, mix-blend-mode }
+          // epub.js underline uses SVG: { stroke, stroke-opacity, mix-blend-mode }
+          const styles = a.type === 'underline'
+            ? { stroke: a.color || '#3b82f6', 'stroke-opacity': '0.55', 'mix-blend-mode': 'multiply' }
+            : { fill: a.color || '#fef08a', 'fill-opacity': '0.35', 'mix-blend-mode': 'multiply' }
+          r.annotations.add(a.type, a.cfi, {}, undefined, '', styles)
+        } catch {}
+      }
+    })
+    appliedAnnotationKeys.current = currentKeys
+  }, [props.annotations, isReady])
+
+  // Helper: force re-render annotation panes after layout settles
+  const refreshAnnotations = useCallback(() => {
+    const r = renditionRef.current
+    if (!r) return
+    const views = r.views()
+    if (!views) return
+    const viewList = Array.isArray(views) ? views : (views as any).all?.() || []
+    viewList.forEach((view: any) => {
+      if (view.pane) view.pane.render()
+    })
+  }, [])
+
+  // Force re-render annotations after epub.js rendered event
+  useEffect(() => {
+    const r = renditionRef.current
+    if (!r) return
+    const onRendered = () => {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => refreshAnnotations())
+      })
+    }
+    r.on('rendered', onRendered)
+    return () => { r.off('rendered', onRendered) }
+  }, [isReady, refreshAnnotations])
+
   // Sync settings
   useEffect(() => {
     if (!renditionRef.current) return
     const r = renditionRef.current
+
+    // Get theme colors for explicit override (prevent CSS accumulation bugs)
+    const themeColors: Record<string, { bg: string; text: string }> = {
+      light: { bg: '#ffffff', text: '#333333' },
+      sepia: { bg: '#fdf6e3', text: '#433422' },
+      dark: { bg: '#1e1e1e', text: '#cccccc' },
+      gray: { bg: '#f0f0f0', text: '#444444' },
+      'night-blue': { bg: '#0d1b2a', text: '#b8c7d6' },
+      'night-green': { bg: '#0a1a0f', text: '#b8d6c0' },
+    }
+    const tc = themeColors[props.settings.theme]
+
     r.themes.select(props.settings.theme)
+    // Explicitly set colors to prevent stale overrides from previous theme switches
+    r.themes.override('background-color', tc.bg)
+    r.themes.override('color', tc.text)
     r.themes.fontSize(props.settings.fontSize + '%')
     r.themes.override('line-height', props.settings.lineHeight.toString())
     r.themes.override('font-family', props.settings.fontFamily)
@@ -174,7 +248,15 @@ const EpubRenderer = forwardRef<RendererRef, RendererProps>(function EpubRendere
         r.display()
       }
     }
-  }, [props.settings])
+
+    // Force re-render annotations after layout settles from settings change
+    const timer = setTimeout(() => {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => refreshAnnotations())
+      })
+    }, 150)
+    return () => clearTimeout(timer)
+  }, [props.settings, refreshAnnotations])
 
   const search = useCallback(async (query: string, useRegex?: boolean): Promise<SearchResult[]> => {
     if (!query.trim() || !bookRef.current) return []

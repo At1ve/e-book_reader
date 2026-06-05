@@ -138,9 +138,11 @@ declare global {
       exportFile: (data: string, defaultName: string) => Promise<boolean>
       importFile: () => Promise<string | null>
       downloadOpdsBook: (url: string, defaultName: string) => Promise<string | null>
+      openBookInWindow: (bookId: string, title: string) => Promise<boolean>
       getWindowState: () => Promise<WindowState>
       saveWindowState: (state: WindowState) => Promise<void>
       setTray: (enabled: boolean) => Promise<void>
+      toggleDevTools: () => Promise<void>
     }
   }
 }

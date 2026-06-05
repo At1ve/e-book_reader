@@ -2,7 +2,8 @@ import { ArrowLeft, Menu, Search, Settings, Maximize, Minimize, Bookmark, Volume
 
 interface ReaderHeaderProps {
   title: string
-  isIdle: boolean
+  visible?: boolean
+  isIdle?: boolean
   isSidebarOpen: boolean
   isSettingsOpen: boolean
   isFullscreen?: boolean
@@ -21,7 +22,7 @@ interface ReaderHeaderProps {
 }
 
 export function ReaderHeader({
-  title, isIdle, isSidebarOpen, isSettingsOpen, isFullscreen = false,
+  title, visible, isIdle, isSidebarOpen, isSettingsOpen, isFullscreen = false,
   isDark = false, isBookmarked = false, isSpeaking = false,
   onBack, onToggleSidebar, onToggleSettings, onToggleFullscreen,
   onToggleSearch, onToggleBookmark, onToggleTts, onToggleShortcuts,
@@ -30,7 +31,7 @@ export function ReaderHeader({
   return (
     <div
       className={`absolute top-0 left-0 right-0 h-14 flex items-center justify-between px-4 z-20 shrink-0 select-none transition-all duration-500 ${
-        isIdle ? '-translate-y-full opacity-0' : 'translate-y-0 opacity-100'
+        (visible !== undefined ? visible : !isIdle) ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'
       } ${isDark ? 'bg-[#1e1e1e]/90 text-white shadow-md' : 'bg-white/90 shadow-sm backdrop-blur'}`}
     >
       <div className="flex items-center gap-4 w-1/3">

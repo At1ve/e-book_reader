@@ -12,4 +12,6 @@ contextBridge.exposeInMainWorld('electronAPI', {
   saveWindowState: (state: any) => ipcRenderer.invoke('window:saveState', state),
   setTray: (enabled: boolean) => ipcRenderer.invoke('tray:set', enabled),
   downloadOpdsBook: (url: string, defaultName: string) => ipcRenderer.invoke('opds:download', url, defaultName),
+  openBookInWindow: (bookId: string, title: string) => ipcRenderer.invoke('book:openInWindow', bookId, title),
+  toggleDevTools: () => ipcRenderer.invoke('window:toggleDevTools'),
 })

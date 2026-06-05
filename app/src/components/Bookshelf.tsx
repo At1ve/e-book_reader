@@ -50,6 +50,14 @@ export function Bookshelf({ onBookClick }: { onBookClick: (book: Book) => void }
     })
   }, [])
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'F12') { e.preventDefault(); window.electronAPI.toggleDevTools() }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [])
+
   const handleImportFile = async (filePath: string) => {
     if (books.find((b) => b.filePath === filePath)) {
       alert(t('bookshelf.alreadyImported'))

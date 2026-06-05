@@ -98,7 +98,15 @@ export function ReaderSidebar({
           isOpen ? 'translate-x-0' : '-translate-x-full lg:-translate-x-full lg:hidden'
         } ${isDark ? 'bg-[#222222] border-gray-800' : 'bg-[#FAF9F8] border-gray-200'}`}
       >
-        <div className={`flex text-sm text-center border-b font-medium ${isDark ? 'border-gray-700' : 'border-gray-200'}`}>
+        <div className={`flex items-center border-b font-medium ${isDark ? 'border-gray-700' : 'border-gray-200'}`}>
+        <button
+          onClick={onClose}
+          className={`p-3 hover:bg-black/5 transition ${isDark ? 'text-gray-400 hover:text-white' : 'text-gray-500 hover:text-black'}`}
+          title="关闭侧栏"
+        >
+          <X size={18} />
+        </button>
+        <div className="flex flex-1 text-sm text-center">
           <button
             onClick={() => onTabChange('TOC')}
             className={`flex-1 py-3 transition ${
@@ -147,6 +155,7 @@ export function ReaderSidebar({
           >
             {t('reader.annotations')}({annotations.length})
           </button>
+        </div>
         </div>
 
         <div className="flex-1 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-400">

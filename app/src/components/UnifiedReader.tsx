@@ -29,6 +29,10 @@ interface UnifiedReaderProps {
   onBack: () => void
 }
 
+function isBookInSeparateWindow(): boolean {
+  return !!new URLSearchParams(window.location.search).get('bookId')
+}
+
 const RENDERER_MAP: Record<string, React.ComponentType<any>> = {
   [BookFormat.EPUB]: EpubRenderer,
   [BookFormat.TXT]: TxtRenderer,
@@ -62,6 +66,8 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
     initialBookmarks,
   })
   const { isIdle } = useIdle()
+  const [headerVisible, setHeaderVisible] = useState(false)
+  const headerHideTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
   const addAnnotationStore = useBookStore((s) => s.addAnnotation)
   const removeAnnotationStore = useBookStore((s) => s.removeAnnotation)
 
@@ -114,13 +120,29 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
   }, [progress, pageCount])
 
   const getSelectionRect = useCallback(() => {
+    // For EPUB, the selection is inside an iframe — get it from there
+    if (book.format === BookFormat.EPUB) {
+      const iframe = document.querySelector('iframe')
+      const iframeWin = iframe?.contentWindow
+      if (iframeWin) {
+        const sel = iframeWin.getSelection()
+        if (sel && sel.rangeCount > 0) {
+          const range = sel.getRangeAt(0)
+          if (!range.collapsed) {
+            const rect = range.getBoundingClientRect()
+            return { left: rect.left, top: rect.top, width: rect.width, height: rect.height }
+          }
+        }
+      }
+      return { left: 0, top: 0, width: 0, height: 0 }
+    }
     const sel = window.getSelection()
     if (!sel || sel.rangeCount === 0) return { left: 0, top: 0, width: 0, height: 0 }
     const range = sel.getRangeAt(0)
     if (range.collapsed) return { left: 0, top: 0, width: 0, height: 0 }
     const rect = range.getBoundingClientRect()
     return { left: rect.left, top: rect.top, width: rect.width, height: rect.height }
-  }, [])
+  }, [book.format])
 
   const handleSelection = useCallback((sel: { text: string; cfi: string } | null) => {
     if (!sel || !sel.text.trim()) { setSelection(null); return }
@@ -335,11 +357,13 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
         if (isShortcutsOpen) { setShortcutsOpen(false); return }
         if (isSettingsOpen) { setSettingsOpen(false); return }
         if (isSidebarOpen) { setSidebarOpen(false); return }
+        if (document.fullscreenElement) { document.exitFullscreen?.(); return }
+        if (isBookInSeparateWindow()) { window.close(); return }
         onBack()
         return
       }
       if (e.key === 'F11') { e.preventDefault(); handleToggleFullscreen(); return }
-      if (e.key === '?') { setShortcutsOpen((v) => !v); return }
+      if (e.key === 'F12') { e.preventDefault(); window.electronAPI.toggleDevTools(); return }
       if (e.key === 'ArrowLeft' || e.key === 'PageUp') { rendererRef.current?.goToPage('prev'); return }
       if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
         e.preventDefault()
@@ -361,6 +385,10 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
     const onFs = () => { if (!document.fullscreenElement) setFullscreen(false) }
     document.addEventListener('fullscreenchange', onFs)
     return () => document.removeEventListener('fullscreenchange', onFs)
+  }, [])
+
+  useEffect(() => {
+    return () => { if (headerHideTimer.current) clearTimeout(headerHideTimer.current) }
   }, [])
 
   // Listen for mouseup to detect selections in non-EPUB renderers
@@ -416,10 +444,24 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
       className="flex flex-col h-screen overflow-hidden relative select-none"
       style={{ backgroundColor: themeColors.bg, color: themeColors.text }}
     >
-      <ReaderHeader
-        title={book.title}
-        isIdle={isIdle}
-        isSidebarOpen={isSidebarOpen}
+      {/* Invisible trigger zone — 8px at top to show the header */}
+      <div
+        className="absolute top-0 left-0 right-0 h-2 z-30"
+        onMouseEnter={() => {
+          if (headerHideTimer.current) { clearTimeout(headerHideTimer.current); headerHideTimer.current = null }
+          setHeaderVisible(true)
+        }}
+      />
+      <div onMouseLeave={() => {
+        headerHideTimer.current = setTimeout(() => {
+          setHeaderVisible(false)
+          headerHideTimer.current = null
+        }, 1000)
+      }}>
+        <ReaderHeader
+          title={book.title}
+          visible={headerVisible}
+          isSidebarOpen={isSidebarOpen}
         isSettingsOpen={isSettingsOpen}
         isFullscreen={isFullscreen}
         isDark={isDark}
@@ -428,6 +470,7 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
         onBack={() => {
           if (isSidebarOpen) setSidebarOpen(false)
           else if (isSettingsOpen) setSettingsOpen(false)
+          else if (isBookInSeparateWindow()) window.close()
           else onBack()
         }}
         onToggleSidebar={handleToggleSidebar}
@@ -442,6 +485,7 @@ export function UnifiedReader({ book, onBack }: UnifiedReaderProps) {
         onToggleShortcuts={() => setShortcutsOpen((v) => !v)}
         isSearchOpen={sidebarTab === 'SEARCH' && isSidebarOpen}
       />
+      </div>
 
       <div className="flex flex-1 overflow-hidden">
         <ReaderSidebar
