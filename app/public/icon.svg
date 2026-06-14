@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="sparkle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景圆角矩形 -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- 书脊 -->
+  <rect x="136" y="80" width="24" height="352" rx="4" fill="#c7d2fe" opacity="0.6"/>
+
+  <!-- 左页 -->
+  <path d="M160 90 Q240 80 320 90 L320 430 Q240 440 160 430 Z" fill="url(#page)" opacity="0.9"/>
+  
+  <!-- 右页 -->
+  <path d="M336 90 Q416 80 496 90 L496 430 Q416 440 336 430 Z" fill="url(#page)" opacity="0.7"/>
+
+  <!-- 书签 -->
+  <path d="M360 60 L360 200 L380 175 L400 200 L400 60 Z" fill="#fbbf24"/>
+
+  <!-- 文字行（左页） -->
+  <rect x="190" y="140" width="100" height="8" rx="4" fill="#6366f1" opacity="0.3"/>
+  <rect x="190" y="165" width="85" height="8" rx="4" fill="#6366f1" opacity="0.3"/>
+  <rect x="190" y="190" width="95" height="8" rx="4" fill="#6366f1" opacity="0.3"/>
+  <rect x="190" y="215" width="70" height="8" rx="4" fill="#6366f1" opacity="0.3"/>
+  <rect x="190" y="240" width="90" height="8" rx="4" fill="#6366f1" opacity="0.3"/>
+  <rect x="190" y="265" width="80" height="8" rx="4" fill="#6366f1" opacity="0.2"/>
+
+  <!-- AI 星星 ✦ -->
+  <g transform="translate(420, 140) scale(1.2)">
+    <path d="M0,-30 L8,-8 L30,0 L8,8 L0,30 L-8,8 L-30,0 L-8,-8 Z" fill="url(#sparkle)"/>
+    <circle cx="0" cy="0" r="6" fill="#fff" opacity="0.9"/>
+  </g>
+
+  <!-- 小星星装饰 -->
+  <g transform="translate(460, 200) scale(0.6)">
+    <path d="M0,-20 L5,-5 L20,0 L5,5 L0,20 L-5,5 L-20,0 L-5,-5 Z" fill="#fde68a" opacity="0.6"/>
+  </g>
+  <g transform="translate(410, 220) scale(0.4)">
+    <path d="M0,-20 L5,-5 L20,0 L5,5 L0,20 L-5,5 L-20,0 L-5,-5 Z" fill="#fde68a" opacity="0.4"/>
+  </g>
+</svg>
