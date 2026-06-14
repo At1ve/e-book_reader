@@ -1,0 +1,467 @@
+https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks
+
+[
+  {
+    "name": "kosyncPreview.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/kosyncPreview.ts",
+    "sha": "f80a17f65a6b97e5f8498b94ab9112c1b7d8778b",
+    "size": 1549,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/kosyncPreview.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/kosyncPreview.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/f80a17f65a6b97e5f8498b94ab9112c1b7d8778b",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/kosyncPreview.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/kosyncPreview.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/f80a17f65a6b97e5f8498b94ab9112c1b7d8778b",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/kosyncPreview.ts"
+    }
+  },
+  {
+    "name": "kosyncProgress.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/kosyncProgress.ts",
+    "sha": "c819d252bd859bbddc94f9a72c8e35aef4a411da",
+    "size": 2604,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/kosyncProgress.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/kosyncProgress.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/c819d252bd859bbddc94f9a72c8e35aef4a411da",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/kosyncProgress.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/kosyncProgress.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/c819d252bd859bbddc94f9a72c8e35aef4a411da",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/kosyncProgress.ts"
+    }
+  },
+  {
+    "name": "useAnnotationEditor.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useAnnotationEditor.ts",
+    "sha": "810259a8dbced2e21fe1a3152377c71089f342f1",
+    "size": 3842,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useAnnotationEditor.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useAnnotationEditor.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/810259a8dbced2e21fe1a3152377c71089f342f1",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useAnnotationEditor.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useAnnotationEditor.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/810259a8dbced2e21fe1a3152377c71089f342f1",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useAnnotationEditor.ts"
+    }
+  },
+  {
+    "name": "useAutoHideScrollbar.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useAutoHideScrollbar.ts",
+    "sha": "15abb501fd3af172f2f226a87b2a64bd10372827",
+    "size": 1410,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useAutoHideScrollbar.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useAutoHideScrollbar.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/15abb501fd3af172f2f226a87b2a64bd10372827",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useAutoHideScrollbar.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useAutoHideScrollbar.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/15abb501fd3af172f2f226a87b2a64bd10372827",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useAutoHideScrollbar.ts"
+    }
+  },
+  {
+    "name": "useAutoSaveBookCover.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useAutoSaveBookCover.ts",
+    "sha": "304aa314dfb1936ff20912f7fd299a76af2c90c4",
+    "size": 7048,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useAutoSaveBookCover.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useAutoSaveBookCover.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/304aa314dfb1936ff20912f7fd299a76af2c90c4",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useAutoSaveBookCover.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useAutoSaveBookCover.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/304aa314dfb1936ff20912f7fd299a76af2c90c4",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useAutoSaveBookCover.ts"
+    }
+  },
+  {
+    "name": "useBookShortcuts.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useBookShortcuts.ts",
+    "sha": "62e1022bf6c7abedc9a60fdaf8a95a47fe014e31",
+    "size": 14126,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBookShortcuts.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBookShortcuts.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/62e1022bf6c7abedc9a60fdaf8a95a47fe014e31",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useBookShortcuts.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBookShortcuts.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/62e1022bf6c7abedc9a60fdaf8a95a47fe014e31",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBookShortcuts.ts"
+    }
+  },
+  {
+    "name": "useBooknotesNav.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useBooknotesNav.ts",
+    "sha": "fb2295e079aa389daa024eb86132d258f04a1232",
+    "size": 6522,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBooknotesNav.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBooknotesNav.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/fb2295e079aa389daa024eb86132d258f04a1232",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useBooknotesNav.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBooknotesNav.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/fb2295e079aa389daa024eb86132d258f04a1232",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBooknotesNav.ts"
+    }
+  },
+  {
+    "name": "useBooksManager.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useBooksManager.ts",
+    "sha": "eca8646d6a5ebf4f93c583f229a9dab9206aabb7",
+    "size": 2462,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBooksManager.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBooksManager.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/eca8646d6a5ebf4f93c583f229a9dab9206aabb7",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useBooksManager.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBooksManager.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/eca8646d6a5ebf4f93c583f229a9dab9206aabb7",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBooksManager.ts"
+    }
+  },
+  {
+    "name": "useBrightnessGesture.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useBrightnessGesture.ts",
+    "sha": "4d6d57a7bee9c28063b55d610e438de7364e5e15",
+    "size": 7300,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBrightnessGesture.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBrightnessGesture.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/4d6d57a7bee9c28063b55d610e438de7364e5e15",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useBrightnessGesture.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useBrightnessGesture.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/4d6d57a7bee9c28063b55d610e438de7364e5e15",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useBrightnessGesture.ts"
+    }
+  },
+  {
+    "name": "useCurrentBattery.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useCurrentBattery.ts",
+    "sha": "bc0716c70e8f84ae573a6cf743cac51e42fb9a78",
+    "size": 1937,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useCurrentBattery.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useCurrentBattery.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/bc0716c70e8f84ae573a6cf743cac51e42fb9a78",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useCurrentBattery.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useCurrentBattery.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/bc0716c70e8f84ae573a6cf743cac51e42fb9a78",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useCurrentBattery.ts"
+    }
+  },
+  {
+    "name": "useCurrentTime.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useCurrentTime.ts",
+    "sha": "016f3c36e2dbd7f54f164cce4c466be2a25aae77",
+    "size": 650,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useCurrentTime.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useCurrentTime.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/016f3c36e2dbd7f54f164cce4c466be2a25aae77",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useCurrentTime.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useCurrentTime.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/016f3c36e2dbd7f54f164cce4c466be2a25aae77",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useCurrentTime.ts"
+    }
+  },
+  {
+    "name": "useFoliateEvents.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useFoliateEvents.ts",
+    "sha": "d9b61e0b38116e96bc86f5526e1b5de5765d2794",
+    "size": 2357,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useFoliateEvents.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useFoliateEvents.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/d9b61e0b38116e96bc86f5526e1b5de5765d2794",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useFoliateEvents.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useFoliateEvents.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/d9b61e0b38116e96bc86f5526e1b5de5765d2794",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useFoliateEvents.ts"
+    }
+  },
+  {
+    "name": "useHardcoverSync.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useHardcoverSync.ts",
+    "sha": "d3e0597e8497b8f3ce843a71bba02d1f5e31fb4d",
+    "size": 4908,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useHardcoverSync.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useHardcoverSync.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/d3e0597e8497b8f3ce843a71bba02d1f5e31fb4d",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useHardcoverSync.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useHardcoverSync.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/d3e0597e8497b8f3ce843a71bba02d1f5e31fb4d",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useHardcoverSync.ts"
+    }
+  },
+  {
+    "name": "useIframeEvents.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useIframeEvents.ts",
+    "sha": "fc64cd73e7a07dc6ee00d4912c903163810e7758",
+    "size": 11640,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useIframeEvents.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useIframeEvents.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/fc64cd73e7a07dc6ee00d4912c903163810e7758",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useIframeEvents.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useIframeEvents.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/fc64cd73e7a07dc6ee00d4912c903163810e7758",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useIframeEvents.ts"
+    }
+  },
+  {
+    "name": "useInstantAnnotation.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useInstantAnnotation.ts",
+    "sha": "4e58ab36b9131c7a17e707ef60d607150e9a8e1f",
+    "size": 11440,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useInstantAnnotation.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useInstantAnnotation.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/4e58ab36b9131c7a17e707ef60d607150e9a8e1f",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useInstantAnnotation.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useInstantAnnotation.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/4e58ab36b9131c7a17e707ef60d607150e9a8e1f",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useInstantAnnotation.ts"
+    }
+  },
+  {
+    "name": "useKOSync.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useKOSync.ts",
+    "sha": "f1b31b6536e78b598cab443babdadbb92cde6b79",
+    "size": 15845,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useKOSync.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useKOSync.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/f1b31b6536e78b598cab443babdadbb92cde6b79",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useKOSync.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useKOSync.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/f1b31b6536e78b598cab443babdadbb92cde6b79",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useKOSync.ts"
+    }
+  },
+  {
+    "name": "useNotesSync.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useNotesSync.ts",
+    "sha": "a93a23421bc4026a7a49b820afab783c9c10d12e",
+    "size": 7230,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useNotesSync.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useNotesSync.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/a93a23421bc4026a7a49b820afab783c9c10d12e",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useNotesSync.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useNotesSync.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/a93a23421bc4026a7a49b820afab783c9c10d12e",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useNotesSync.ts"
+    }
+  },
+  {
+    "name": "useOpenAIInNotebook.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useOpenAIInNotebook.ts",
+    "sha": "b606454d5f66e67f1a8b86a911b790a7a57d9fa8",
+    "size": 1365,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useOpenAIInNotebook.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useOpenAIInNotebook.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/b606454d5f66e67f1a8b86a911b790a7a57d9fa8",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useOpenAIInNotebook.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useOpenAIInNotebook.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/b606454d5f66e67f1a8b86a911b790a7a57d9fa8",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useOpenAIInNotebook.ts"
+    }
+  },
+  {
+    "name": "usePagination.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/usePagination.ts",
+    "sha": "f4247953a0ab0565b02d1a35303a1dc478638182",
+    "size": 19208,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/usePagination.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/usePagination.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/f4247953a0ab0565b02d1a35303a1dc478638182",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/usePagination.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/usePagination.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/f4247953a0ab0565b02d1a35303a1dc478638182",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/usePagination.ts"
+    }
+  },
+  {
+    "name": "useParagraphMode.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useParagraphMode.ts",
+    "sha": "c12387db76484557665514b98502d3a637b4f0f5",
+    "size": 16748,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useParagraphMode.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useParagraphMode.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/c12387db76484557665514b98502d3a637b4f0f5",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useParagraphMode.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useParagraphMode.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/c12387db76484557665514b98502d3a637b4f0f5",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useParagraphMode.ts"
+    }
+  },
+  {
+    "name": "useProgressAutoSave.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useProgressAutoSave.ts",
+    "sha": "74bf9ca75494ff87dd9d5fb84847081c4c9e922a",
+    "size": 3489,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useProgressAutoSave.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useProgressAutoSave.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/74bf9ca75494ff87dd9d5fb84847081c4c9e922a",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useProgressAutoSave.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useProgressAutoSave.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/74bf9ca75494ff87dd9d5fb84847081c4c9e922a",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useProgressAutoSave.ts"
+    }
+  },
+  {
+    "name": "useProgressSync.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useProgressSync.ts",
+    "sha": "fc8ed9e0b28851c33422b5735ab7c925726d50c6",
+    "size": 12399,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useProgressSync.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useProgressSync.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/fc8ed9e0b28851c33422b5735ab7c925726d50c6",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useProgressSync.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useProgressSync.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/fc8ed9e0b28851c33422b5735ab7c925726d50c6",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useProgressSync.ts"
+    }
+  },
+  {
+    "name": "useReadwiseSync.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useReadwiseSync.ts",
+    "sha": "98d21080bf2b19b952a91105eaf46a4edcdf3769",
+    "size": 4253,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useReadwiseSync.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useReadwiseSync.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/98d21080bf2b19b952a91105eaf46a4edcdf3769",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useReadwiseSync.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useReadwiseSync.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/98d21080bf2b19b952a91105eaf46a4edcdf3769",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useReadwiseSync.ts"
+    }
+  },
+  {
+    "name": "useScrollToItem.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useScrollToItem.ts",
+    "sha": "b4dbf6226b0e56250571f3e649b2df0c55e83ca2",
+    "size": 1684,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useScrollToItem.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useScrollToItem.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/b4dbf6226b0e56250571f3e649b2df0c55e83ca2",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useScrollToItem.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useScrollToItem.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/b4dbf6226b0e56250571f3e649b2df0c55e83ca2",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useScrollToItem.ts"
+    }
+  },
+  {
+    "name": "useSearchNav.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useSearchNav.ts",
+    "sha": "f9836a4e1bd7b76ae751916473ead2b4cede46b4",
+    "size": 5118,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useSearchNav.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useSearchNav.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/f9836a4e1bd7b76ae751916473ead2b4cede46b4",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useSearchNav.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useSearchNav.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/f9836a4e1bd7b76ae751916473ead2b4cede46b4",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useSearchNav.ts"
+    }
+  },
+  {
+    "name": "useSidebar.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useSidebar.ts",
+    "sha": "ee38e37973b9243b0eec7f1043cdaaabd1652f4a",
+    "size": 1551,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useSidebar.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useSidebar.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/ee38e37973b9243b0eec7f1043cdaaabd1652f4a",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useSidebar.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useSidebar.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/ee38e37973b9243b0eec7f1043cdaaabd1652f4a",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useSidebar.ts"
+    }
+  },
+  {
+    "name": "useSpatialNavigation.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useSpatialNavigation.ts",
+    "sha": "546c014f4af44456f5d4c766b9347a0d48ee9bd1",
+    "size": 3770,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useSpatialNavigation.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useSpatialNavigation.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/546c014f4af44456f5d4c766b9347a0d48ee9bd1",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useSpatialNavigation.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useSpatialNavigation.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/546c014f4af44456f5d4c766b9347a0d48ee9bd1",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useSpatialNavigation.ts"
+    }
+  },
+  {
+    "name": "useTTSControl.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useTTSControl.ts",
+    "sha": "1c405ee6942e6cd88f6bfb8e50f2ca972c97a70c",
+    "size": 29811,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useTTSControl.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useTTSControl.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/1c405ee6942e6cd88f6bfb8e50f2ca972c97a70c",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useTTSControl.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useTTSControl.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/1c405ee6942e6cd88f6bfb8e50f2ca972c97a70c",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useTTSControl.ts"
+    }
+  },
+  {
+    "name": "useTTSMediaSession.ts",
+    "path": "apps/readest-app/src/app/reader/hooks/useTTSMediaSession.ts",
+    "sha": "efd328c3e40f5e24e76d617c23bd2d1178c94c4d",
+    "size": 4118,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useTTSMediaSession.ts?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/hooks/useTTSMediaSession.ts",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/efd328c3e40f5e24e76d617c23bd2d1178c94c4d",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/hooks/useTTSMediaSession.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/hooks/useTTSMediaSession.ts?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/efd328c3e40f5e24e76d617c23bd2d1178c94c4d",
+      "html": "https://github.com/readest/reade
+
+[… truncated 5678 chars …]

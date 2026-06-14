@@ -1,0 +1,1 @@
+const data = JSON.stringify([{id:"deepseek",name:"DeepSeek",endpoint:"https://api.deepseek.com",apiKey:"sk-61b73cff47c14015a9f933ffc5b81394",model:"deepseek-chat",enabled:true}]); console.log(data);

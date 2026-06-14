@@ -1,0 +1,827 @@
+https://api.github.com/repos/readest/readest/git/trees/main?recursive=1
+
+{
+  "sha": "cc618b873916772a33544570f86d5c0e54baf91a",
+  "url": "https://api.github.com/repos/readest/readest/git/trees/cc618b873916772a33544570f86d5c0e54baf91a",
+  "tree": [
+    {
+      "path": ".devcontainer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f796f7c2964240d9b148586a643bc186e755fd7",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/3f796f7c2964240d9b148586a643bc186e755fd7"
+    },
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93207710d031e756bdd498598dffe89ef37f5ea1",
+      "size": 273,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/93207710d031e756bdd498598dffe89ef37f5ea1"
+    },
+    {
+      "path": ".dockerignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66fa68a160db6e21f8b3bf7e1456cc2d9c4fa4be",
+      "size": 553,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/66fa68a160db6e21f8b3bf7e1456cc2d9c4fa4be"
+    },
+    {
+      "path": ".editorconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0e6a0b00eafc0e7308e8f4b060dccea7438d762",
+      "size": 50,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/b0e6a0b00eafc0e7308e8f4b060dccea7438d762"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b782b1d6ada0f1b262e5c82a20a087fa316ea4b5",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/b782b1d6ada0f1b262e5c82a20a087fa316ea4b5"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "509fc6d8df2882da7cef587bc32e042c97811f03",
+      "size": 855,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/509fc6d8df2882da7cef587bc32e042c97811f03"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0705795f88a39a26b61fd65df45b5da76bf3e22e",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/0705795f88a39a26b61fd65df45b5da76bf3e22e"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature-request.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "146afe177e57fbee545618c94d3d7e4c5c7bfb62",
+      "size": 687,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/146afe177e57fbee545618c94d3d7e4c5c7bfb62"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/report-bug.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9b30b13aef35c4f290cf20c72e871c201dffa0a",
+      "size": 978,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/e9b30b13aef35c4f290cf20c72e871c201dffa0a"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c8475ee400525f197c65ae4077251d51abcd80c",
+      "size": 578,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/8c8475ee400525f197c65ae4077251d51abcd80c"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "771b5b9092923a6d8868a58c83821188e3f5b859",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/771b5b9092923a6d8868a58c83821188e3f5b859"
+    },
+    {
+      "path": ".github/workflows/android-e2e.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1b6df224d4e7a826f7b76b1b4fcdda36ac51fd1",
+      "size": 4705,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/b1b6df224d4e7a826f7b76b1b4fcdda36ac51fd1"
+    },
+    {
+      "path": ".github/workflows/codeql.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb124687ace52dc7aa1a73504a6563dc1499ea6b",
+      "size": 5028,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/cb124687ace52dc7aa1a73504a6563dc1499ea6b"
+    },
+    {
+      "path": ".github/workflows/docker-image.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69700047d9e5ad64a675af004fe3658e2aa960d6",
+      "size": 7186,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/69700047d9e5ad64a675af004fe3658e2aa960d6"
+    },
+    {
+      "path": ".github/workflows/pull-request.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e679b8f5cfed538d084c44dccfbca3d869c37cc",
+      "size": 12510,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/1e679b8f5cfed538d084c44dccfbca3d869c37cc"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5ca9d3866df270956cdc1968c300b1dc6a01bca",
+      "size": 19937,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/a5ca9d3866df270956cdc1968c300b1dc6a01bca"
+    },
+    {
+      "path": ".github/workflows/scorecard.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e588b6ddb01858e7035eee41e0f7a681674a8700",
+      "size": 3475,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/e588b6ddb01858e7035eee41e0f7a681674a8700"
+    },
+    {
+      "path": ".github/workflows/upload-to-r2.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a0131b2d51f74480ddf1ce91c49c7d10a6f4ac8",
+      "size": 2201,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/9a0131b2d51f74480ddf1ce91c49c7d10a6f4ac8"
+    },
+    {
+      "path": ".github/workflows/vercel-merge.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15ab32abef63852687794237471e5f07f9a20832",
+      "size": 637,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/15ab32abef63852687794237471e5f07f9a20832"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "658a4d42134f3f168f0e0077bcae1a3ba51042ce",
+      "size": 600,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/658a4d42134f3f168f0e0077bcae1a3ba51042ce"
+    },
+    {
+      "path": ".gitmodules",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58ab33306d890f4a694c90c4253b7f7e4aac506b",
+      "size": 1212,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/58ab33306d890f4a694c90c4253b7f7e4aac506b"
+    },
+    {
+      "path": ".husky",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7d23c9088745217167c5a203769501798041e888",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/7d23c9088745217167c5a203769501798041e888"
+    },
+    {
+      "path": ".husky/pre-commit",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5ee7abd87c6fd21a951755c1a73e539d8390a50c",
+      "size": 22,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5ee7abd87c6fd21a951755c1a73e539d8390a50c"
+    },
+    {
+      "path": ".husky/pre-push",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "931039a4463f568547d53e8bf44fd2dc300ba143",
+      "size": 98,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/931039a4463f568547d53e8bf44fd2dc300ba143"
+    },
+    {
+      "path": ".vscode",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5bd9905ef148bd68c3ab3541eaab532f58e2bc01",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/5bd9905ef148bd68c3ab3541eaab532f58e2bc01"
+    },
+    {
+      "path": ".vscode/extensions.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77980092d2fff0862bb258af27d172f374c50004",
+      "size": 152,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/77980092d2fff0862bb258af27d172f374c50004"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bc0d4a7e518ef7666ff66d30b3ce61f27d47f04",
+      "size": 1058,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/1bc0d4a7e518ef7666ff66d30b3ce61f27d47f04"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dc9f3f5c3690137fb5f7d506ccd679031112897",
+      "size": 4162,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/2dc9f3f5c3690137fb5f7d506ccd679031112897"
+    },
+    {
+      "path": "Cargo.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ffb75ba7b89a32c8cc18111864b61e86280b0f3",
+      "size": 264114,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/9ffb75ba7b89a32c8cc18111864b61e86280b0f3"
+    },
+    {
+      "path": "Cargo.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ca3c71ffeab77abd436bfdbf079d3adc063cbfe",
+      "size": 873,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/2ca3c71ffeab77abd436bfdbf079d3adc063cbfe"
+    },
+    {
+      "path": "Dockerfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c83788cc49c8c2296ec5c7d9c2b34899c956f0fa",
+      "size": 2597,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/c83788cc49c8c2296ec5c7d9c2b34899c956f0fa"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dba13ed2ddf783ee8118c6a581dbf75305f816a3",
+      "size": 34520,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/dba13ed2ddf783ee8118c6a581dbf75305f816a3"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d83280893e183c8f2598f7abec32152d0a046d18",
+      "size": 20081,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/d83280893e183c8f2598f7abec32152d0a046d18"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a84141271154595d0b86a59d6e40b701f51734",
+      "size": 6870,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/f8a84141271154595d0b86a59d6e40b701f51734"
+    },
+    {
+      "path": "apps",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c537527c8f8ec8625845d929efa1ac156c189fd8",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/c537527c8f8ec8625845d929efa1ac156c189fd8"
+    },
+    {
+      "path": "apps/readest-app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d36627ba5024b09f50f7513afefe26e13d423fe0",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/d36627ba5024b09f50f7513afefe26e13d423fe0"
+    },
+    {
+      "path": "apps/readest-app/.agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ebb607845890e189c933c580808fbc541f759927",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/ebb607845890e189c933c580808fbc541f759927"
+    },
+    {
+      "path": "apps/readest-app/.agents/memory",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "56a116d1b4be9e78cc0787412aec3bf31b6a67a7",
+      "size": 17,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/56a116d1b4be9e78cc0787412aec3bf31b6a67a7"
+    },
+    {
+      "path": "apps/readest-app/.agents/plans",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "c0fa92d9d03223bab3c3e3c63fbc338c2bee2516",
+      "size": 16,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/c0fa92d9d03223bab3c3e3c63fbc338c2bee2516"
+    },
+    {
+      "path": "apps/readest-app/.agents/rules",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "526948310c3512ce5a161fbab0b685d1f085f803",
+      "size": 16,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/526948310c3512ce5a161fbab0b685d1f085f803"
+    },
+    {
+      "path": "apps/readest-app/.claude",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1926c72149b36f02ca6ed8f58ac8efb4f826aad7",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/1926c72149b36f02ca6ed8f58ac8efb4f826aad7"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "826a38e67b812c22e0157dca7e4bfd0eb82ac3c2",
+      "url": "https://api.github.com/repos/readest/readest/git/trees/826a38e67b812c22e0157dca7e4bfd0eb82ac3c2"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/MEMORY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "914ba4b1de6777b37bec843c2e57f1f84f10e5e1",
+      "size": 22814,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/914ba4b1de6777b37bec843c2e57f1f84f10e5e1"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/android-cdp-e2e-lane.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43171f902277b979dea8ad223532f7c981f12c71",
+      "size": 2738,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/43171f902277b979dea8ad223532f7c981f12c71"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/android-hyphen-selection-bounds-1553.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "474694df3806886f0428ca5947b19325aad8fa46",
+      "size": 4871,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/474694df3806886f0428ca5947b19325aad8fa46"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/android-image-callout-freeze.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d0c36b1f8e3f034f0164c7958d0c6994cb45abd",
+      "size": 1552,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/6d0c36b1f8e3f034f0164c7958d0c6994cb45abd"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/android-nativefile-remotefile-io.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "717935872982b9034df1c2d6126939c3ae71b1ef",
+      "size": 5296,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/717935872982b9034df1c2d6126939c3ae71b1ef"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/android-open-with-intent-flow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8b82b283af62d9620bf64e8f785fc49de27ebe8",
+      "size": 4088,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/e8b82b283af62d9620bf64e8f785fc49de27ebe8"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/annotation-share-toolbar-4014.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ea1123afb1f1804cb044e7d2ca94f74985b16d1",
+      "size": 4493,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/1ea1123afb1f1804cb044e7d2ca94f74985b16d1"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/annotator-reader-fixes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "769b41363abbe73371936d92880935a30d812c94",
+      "size": 5538,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/769b41363abbe73371936d92880935a30d812c94"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/book-actions-platform-surfaces.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdbbb4218b0a859339b8e2412f39463e622dda93",
+      "size": 1533,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/fdbbb4218b0a859339b8e2412f39463e622dda93"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/booknote-view-autoscroll-4352.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91ff12f8c96acf55657adc5520951f34a51478bf",
+      "size": 2996,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/91ff12f8c96acf55657adc5520951f34a51478bf"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/bug-patterns.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c850e42126a0d89aad55016da137667ee4e57399",
+      "size": 9184,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/c850e42126a0d89aad55016da137667ee4e57399"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/cdp-android-webview-profiling.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cef1207beb1d7d7430c5ad5e6fe7186aafb17415",
+      "size": 2764,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/cef1207beb1d7d7430c5ad5e6fe7186aafb17415"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/ci-pr-delivery-and-push.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e74abff2876b48edf21bf9bc5191c979fd38db4e",
+      "size": 2404,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/e74abff2876b48edf21bf9bc5191c979fd38db4e"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/cloudflare-workers-websocket.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16d60e0c9fec69b397bed2ef1d4672dcf6c3c3bd",
+      "size": 3399,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/16d60e0c9fec69b397bed2ef1d4672dcf6c3c3bd"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/cover-stale-inplace-mutation-memo.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af420c3c572183fa01159a4bc3e2f34bbbda4fa4",
+      "size": 3045,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/af420c3c572183fa01159a4bc3e2f34bbbda4fa4"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/css-style-fixes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fb818de8d32502e68e96f9eb3f582b27233149a",
+      "size": 3919,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/6fb818de8d32502e68e96f9eb3f582b27233149a"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/custom-fonts-reincarnation-4410.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00163c51fe3375fa89c76218ab5d3e745df4e944",
+      "size": 3187,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/00163c51fe3375fa89c76218ab5d3e745df4e944"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/dark-mode-texture-body-bg-4446.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c04d0b01789b2b7b8d4e5cc9c7bdb7784171a6ec",
+      "size": 4972,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/c04d0b01789b2b7b8d4e5cc9c7bdb7784171a6ec"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/dblclick-drag-pageturn-4524.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f966c70bd40b388787bdc445aafc56ab121ff45",
+      "size": 2599,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/6f966c70bd40b388787bdc445aafc56ab121ff45"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/dependabot-pnpm-overrides.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03553bfac1d98f565a6c7f557a997e176c7fbe98",
+      "size": 2218,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/03553bfac1d98f565a6c7f557a997e176c7fbe98"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/dict-import-contenturi-filename-4489.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac10693143073c74eb4373ddbe1dccb10a6b9883",
+      "size": 2884,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/ac10693143073c74eb4373ddbe1dccb10a6b9883"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/dict-lookup-browser-hijack-4559.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c38ce2502506ecd85a2a1f8bcaf29b335b80e42c",
+      "size": 3372,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/c38ce2502506ecd85a2a1f8bcaf29b335b80e42c"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/dpad-navigation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a204b0883c33c01aad68538ce46d0fcc3e6c0b45",
+      "size": 4175,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/a204b0883c33c01aad68538ce46d0fcc3e6c0b45"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/duokan-fullscreen-cover-scroll.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe6839595e4ebe0248668c9c72e54a1d81e1a0d",
+      "size": 2423,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/cfe6839595e4ebe0248668c9c72e54a1d81e1a0d"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/edge-tts-word-highlighting-4017.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eb05f3542ccea17df1eb9c556d149540fef4cbf",
+      "size": 3114,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/3eb05f3542ccea17df1eb9c556d149540fef4cbf"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/empty-start-cfi-sync.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55a8c718b17e179054761769170a0c733bac17ba",
+      "size": 3219,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/55a8c718b17e179054761769170a0c733bac17ba"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_design_system_doc.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a19e9bc0e24266c32d95d326ebd595b393f4c42",
+      "size": 2728,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/0a19e9bc0e24266c32d95d326ebd595b393f4c42"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_dont_push_every_change.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "973c7c144b3bb861ba982805c31176752b0749c0",
+      "size": 846,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/973c7c144b3bb861ba982805c31176752b0749c0"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_en_plurals_manual.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d5dbeca7030651ec9835982789eee893a09d257",
+      "size": 2954,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/7d5dbeca7030651ec9835982789eee893a09d257"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_gstack_upgrade.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ede2ef9b18367a912a641b0d19bb723a7d0455b0",
+      "size": 694,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/ede2ef9b18367a912a641b0d19bb723a7d0455b0"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_no_lookbehind_regex.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed5527faa7a46dc701b98f2bae1c078c717dd356",
+      "size": 841,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/ed5527faa7a46dc701b98f2bae1c078c717dd356"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_no_test_seams_in_prod.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fd6b8eec86f32a597a5d9f04a794e963f23dde4",
+      "size": 1440,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/2fd6b8eec86f32a597a5d9f04a794e963f23dde4"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_pr_new_branch.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb60d0b1c1cd5bf907f9923b027266c066be7070",
+      "size": 715,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/bb60d0b1c1cd5bf907f9923b027266c066be7070"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_pr_rebase.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5504696e5c0dfa03fda4c6e987aa0e4fe6c63ea8",
+      "size": 469,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5504696e5c0dfa03fda4c6e987aa0e4fe6c63ea8"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_test_file_filter.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5833b3fb9596d414b5a32872f03d9dc9d476ea2d",
+      "size": 655,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5833b3fb9596d414b5a32872f03d9dc9d476ea2d"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/feedback_use_worktree.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fae58250168167d5ba6a78dcabb9e47c14a24b1",
+      "size": 1328,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/7fae58250168167d5ba6a78dcabb9e47c14a24b1"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/foliate-touch-listener-capture-phase.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f24b0c66e8ee794e707d2eaea3512e6bc3b6c48d",
+      "size": 1847,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/f24b0c66e8ee794e707d2eaea3512e6bc3b6c48d"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/footnote-aside-namespace-order-4438.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc2b353eea45281497110d820e0e849628b20912",
+      "size": 2350,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/bc2b353eea45281497110d820e0e849628b20912"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/iframe-cross-realm-instanceof.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e55f7cf842d9e0977b72d44f157032896502b15",
+      "size": 1369,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5e55f7cf842d9e0977b72d44f157032896502b15"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/issue-4112-scroll-anchoring.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80c92198f6ea9b04ec8d6dcf2da81e9697b7bde7",
+      "size": 5379,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/80c92198f6ea9b04ec8d6dcf2da81e9697b7bde7"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/koplugin-cover-upload.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41caed4ab7def244a0340b9729829fa3e5d700a5",
+      "size": 2149,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/41caed4ab7def244a0340b9729829fa3e5d700a5"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/koplugin-i18n.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e890650581f5e1036397a6e86ffdc0168314cc0",
+      "size": 3393,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/7e890650581f5e1036397a6e86ffdc0168314cc0"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/kosync-cfi-spine-resolution.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbd3a5f68346ad7b3647f8e8b68d16bd8807b567",
+      "size": 3005,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/bbd3a5f68346ad7b3647f8e8b68d16bd8807b567"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/layout-ui-fixes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a1635380d2f80abf00ceab3cd741305bb7e4499",
+      "size": 3393,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5a1635380d2f80abf00ceab3cd741305bb7e4499"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/manage-cache-ios-layout.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17a09095bdf2e42a6529f345fdf6c7e8ce7ce07a",
+      "size": 2284,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/17a09095bdf2e42a6529f345fdf6c7e8ce7ce07a"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/notch-mask-texture-4486.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a993d030d7b484a42a979f4fb431d7eb949d909c",
+      "size": 2617,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/a993d030d7b484a42a979f4fb431d7eb949d909c"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/opds-firefox-strict-xml-4479.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bb9430fc7e2b580d2a0eda6635c5b7af396ecb3",
+      "size": 2497,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5bb9430fc7e2b580d2a0eda6635c5b7af396ecb3"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/opds-html-description-4503.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6a7779d65151d24b54b72cef0b070c94a1f1cab",
+      "size": 2850,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/f6a7779d65151d24b54b72cef0b070c94a1f1cab"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/opds2-json-search-4502.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "718cd6d2e6044d720fd90c0fa7884cbfdde9afbc",
+      "size": 1856,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/718cd6d2e6044d720fd90c0fa7884cbfdde9afbc"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/overlayer-splitrange-textnodes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb535371c0d62b9ad75f9fccbe2ff190d3490603",
+      "size": 1995,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/fb535371c0d62b9ad75f9fccbe2ff190d3490603"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/paginated-texture-occlusion-4399.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "018eb000cb3859fbee8fd693b92b45876b9d9a8e",
+      "size": 3011,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/018eb000cb3859fbee8fd693b92b45876b9d9a8e"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/paginator-gutter-bleed-asymmetry-4394.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56ea4c0395115a104cc0d39caa4a6209646eab6d",
+      "size": 4288,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/56ea4c0395115a104cc0d39caa4a6209646eab6d"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/paginator-swipe-bg-flash.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5252b6858b5be6208aff34d063f5626ccae1690c",
+      "size": 3227,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/5252b6858b5be6208aff34d063f5626ccae1690c"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/paragraph-mode-accidental-exit-4474.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4c79177f64e0b9067a192a16606ebd95334fd0f",
+      "size": 2635,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/b4c79177f64e0b9067a192a16606ebd95334fd0f"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/pdfjs-vendor-wasm-decoders.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62541e790eb234ee47cbc62231216835203b75a1",
+      "size": 2320,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/62541e790eb234ee47cbc62231216835203b75a1"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/platform-compat-fixes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fc5318223d9acea9c7df247c2edd10f6109e993",
+      "size": 4682,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/6fc5318223d9acea9c7df247c2edd10f6109e993"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/progressbar-focus-ring-4397.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fe1c58aeada5bd469eba19ebe201e8c92cee1ea",
+      "size": 2371,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/8fe1c58aeada5bd469eba19ebe201e8c92cee1ea"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/reading-ruler-line-aware.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a4e01a81249ba6c1ebaba896091ba42d21ca360",
+      "size": 6026,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/2a4e01a81249ba6c1ebaba896091ba42d21ca360"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/reference-pages-672-4542.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75776b414a30d73845c5e22f9c4388f01a782060",
+      "size": 2348,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/75776b414a30d73845c5e22f9c4388f01a782060"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/rsvp-font-settings-4519.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a84a38878be96976142a59433ea2d89c01680301",
+      "size": 2154,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/a84a38878be96976142a59433ea2d89c01680301"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/share-feature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af177d5f6a9376841331aa2931bf4d1ff47219bc",
+      "size": 4664,
+      "url": "https://api.github.com/repos/readest/readest/git/blobs/af177d5f6a9376841331aa2931bf4d1ff47219bc"
+    },
+    {
+      "path": "apps/readest-app/.claude/memory/table-dark-mode-tint-4419.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2d467991d65ad5b308e6189760f472b7d8477e6",
+      "size": 2430
+
+[… truncated 721064 chars …]

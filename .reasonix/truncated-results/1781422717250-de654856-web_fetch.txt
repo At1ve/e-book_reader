@@ -1,0 +1,465 @@
+https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components
+
+[
+  {
+    "name": "BookmarkToggler.tsx",
+    "path": "apps/readest-app/src/app/reader/components/BookmarkToggler.tsx",
+    "sha": "54fbed9c65cdcfeffc54c45b9ca45b727245a7eb",
+    "size": 4505,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/BookmarkToggler.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/BookmarkToggler.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/54fbed9c65cdcfeffc54c45b9ca45b727245a7eb",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/BookmarkToggler.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/BookmarkToggler.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/54fbed9c65cdcfeffc54c45b9ca45b727245a7eb",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/BookmarkToggler.tsx"
+    }
+  },
+  {
+    "name": "BooksGrid.tsx",
+    "path": "apps/readest-app/src/app/reader/components/BooksGrid.tsx",
+    "sha": "9bb4ffc30a9f2019e87da8350515b3924454915b",
+    "size": 14558,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/BooksGrid.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/BooksGrid.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/9bb4ffc30a9f2019e87da8350515b3924454915b",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/BooksGrid.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/BooksGrid.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/9bb4ffc30a9f2019e87da8350515b3924454915b",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/BooksGrid.tsx"
+    }
+  },
+  {
+    "name": "BrightnessOverlay.tsx",
+    "path": "apps/readest-app/src/app/reader/components/BrightnessOverlay.tsx",
+    "sha": "91b3d4a7fbbb24c7aa45af49899e15d1be65d042",
+    "size": 2172,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/BrightnessOverlay.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/BrightnessOverlay.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/91b3d4a7fbbb24c7aa45af49899e15d1be65d042",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/BrightnessOverlay.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/BrightnessOverlay.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/91b3d4a7fbbb24c7aa45af49899e15d1be65d042",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/BrightnessOverlay.tsx"
+    }
+  },
+  {
+    "name": "DoubleBorder.tsx",
+    "path": "apps/readest-app/src/app/reader/components/DoubleBorder.tsx",
+    "sha": "a1972985681e7d01ae24cbd8dfc305a7181bbbb5",
+    "size": 2288,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/DoubleBorder.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/DoubleBorder.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/a1972985681e7d01ae24cbd8dfc305a7181bbbb5",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/DoubleBorder.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/DoubleBorder.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/a1972985681e7d01ae24cbd8dfc305a7181bbbb5",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/DoubleBorder.tsx"
+    }
+  },
+  {
+    "name": "EmptyState.tsx",
+    "path": "apps/readest-app/src/app/reader/components/EmptyState.tsx",
+    "sha": "c2a87cd590cc05b74ccfbc116a90f6d4da32837f",
+    "size": 1006,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/EmptyState.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/EmptyState.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/c2a87cd590cc05b74ccfbc116a90f6d4da32837f",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/EmptyState.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/EmptyState.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/c2a87cd590cc05b74ccfbc116a90f6d4da32837f",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/EmptyState.tsx"
+    }
+  },
+  {
+    "name": "FoliateViewer.tsx",
+    "path": "apps/readest-app/src/app/reader/components/FoliateViewer.tsx",
+    "sha": "711092da55564984cb4c856473b978340a093d1f",
+    "size": 35131,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/FoliateViewer.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/FoliateViewer.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/711092da55564984cb4c856473b978340a093d1f",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/FoliateViewer.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/FoliateViewer.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/711092da55564984cb4c856473b978340a093d1f",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/FoliateViewer.tsx"
+    }
+  },
+  {
+    "name": "FootnotePopup.tsx",
+    "path": "apps/readest-app/src/app/reader/components/FootnotePopup.tsx",
+    "sha": "d7e457158198ddcbe3cec13849301a921c3d11d3",
+    "size": 15266,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/FootnotePopup.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/FootnotePopup.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/d7e457158198ddcbe3cec13849301a921c3d11d3",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/FootnotePopup.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/FootnotePopup.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/d7e457158198ddcbe3cec13849301a921c3d11d3",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/FootnotePopup.tsx"
+    }
+  },
+  {
+    "name": "HeaderBar.tsx",
+    "path": "apps/readest-app/src/app/reader/components/HeaderBar.tsx",
+    "sha": "5b9d57b6d6c0b3d2cc0020b2ad30188728f3264c",
+    "size": 13204,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/HeaderBar.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/HeaderBar.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/5b9d57b6d6c0b3d2cc0020b2ad30188728f3264c",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/HeaderBar.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/HeaderBar.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/5b9d57b6d6c0b3d2cc0020b2ad30188728f3264c",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/HeaderBar.tsx"
+    }
+  },
+  {
+    "name": "HintInfo.tsx",
+    "path": "apps/readest-app/src/app/reader/components/HintInfo.tsx",
+    "sha": "2524b5a304f7d718e47d2da747435ffd497dee97",
+    "size": 3345,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/HintInfo.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/HintInfo.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/2524b5a304f7d718e47d2da747435ffd497dee97",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/HintInfo.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/HintInfo.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/2524b5a304f7d718e47d2da747435ffd497dee97",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/HintInfo.tsx"
+    }
+  },
+  {
+    "name": "ImageViewer.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ImageViewer.tsx",
+    "sha": "b2fdbe0cdfaf1666a018d970766b73eb73508c42",
+    "size": 14355,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ImageViewer.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ImageViewer.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/b2fdbe0cdfaf1666a018d970766b73eb73508c42",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ImageViewer.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ImageViewer.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/b2fdbe0cdfaf1666a018d970766b73eb73508c42",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ImageViewer.tsx"
+    }
+  },
+  {
+    "name": "KOSyncResolver.tsx",
+    "path": "apps/readest-app/src/app/reader/components/KOSyncResolver.tsx",
+    "sha": "84af9b0a3dbe27b670006b4fb7c7e38dd5247603",
+    "size": 3317,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/KOSyncResolver.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/KOSyncResolver.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/84af9b0a3dbe27b670006b4fb7c7e38dd5247603",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/KOSyncResolver.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/KOSyncResolver.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/84af9b0a3dbe27b670006b4fb7c7e38dd5247603",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/KOSyncResolver.tsx"
+    }
+  },
+  {
+    "name": "NotebookToggler.tsx",
+    "path": "apps/readest-app/src/app/reader/components/NotebookToggler.tsx",
+    "sha": "8565f3180fd7b72d57da7835b315a50aca9ac62b",
+    "size": 1554,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/NotebookToggler.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/NotebookToggler.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/8565f3180fd7b72d57da7835b315a50aca9ac62b",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/NotebookToggler.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/NotebookToggler.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/8565f3180fd7b72d57da7835b315a50aca9ac62b",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/NotebookToggler.tsx"
+    }
+  },
+  {
+    "name": "PageNavigationButtons.tsx",
+    "path": "apps/readest-app/src/app/reader/components/PageNavigationButtons.tsx",
+    "sha": "927d386d85579e7f16d0e0de10e6aba46a99a63a",
+    "size": 7173,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/PageNavigationButtons.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/PageNavigationButtons.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/927d386d85579e7f16d0e0de10e6aba46a99a63a",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/PageNavigationButtons.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/PageNavigationButtons.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/927d386d85579e7f16d0e0de10e6aba46a99a63a",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/PageNavigationButtons.tsx"
+    }
+  },
+  {
+    "name": "ProgressBar.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ProgressBar.tsx",
+    "sha": "4fa4ff3d5e2391f875840f11d39f423495448397",
+    "size": 13428,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ProgressBar.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ProgressBar.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/4fa4ff3d5e2391f875840f11d39f423495448397",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ProgressBar.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ProgressBar.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/4fa4ff3d5e2391f875840f11d39f423495448397",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ProgressBar.tsx"
+    }
+  },
+  {
+    "name": "ProofreadRules.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ProofreadRules.tsx",
+    "sha": "dc79544250e82cf84a15a4b3540b24d56478b6de",
+    "size": 11281,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ProofreadRules.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ProofreadRules.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/dc79544250e82cf84a15a4b3540b24d56478b6de",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ProofreadRules.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ProofreadRules.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/dc79544250e82cf84a15a4b3540b24d56478b6de",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ProofreadRules.tsx"
+    }
+  },
+  {
+    "name": "Reader.tsx",
+    "path": "apps/readest-app/src/app/reader/components/Reader.tsx",
+    "sha": "95185cce3106e0206d7aa0ada5cfce0aac525a07",
+    "size": 7156,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/Reader.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/Reader.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/95185cce3106e0206d7aa0ada5cfce0aac525a07",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/Reader.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/Reader.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/95185cce3106e0206d7aa0ada5cfce0aac525a07",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/Reader.tsx"
+    }
+  },
+  {
+    "name": "ReaderContent.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ReaderContent.tsx",
+    "sha": "e9d1b5013f2dc9c52cae10aad65ac9ea0fc2e693",
+    "size": 10437,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ReaderContent.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ReaderContent.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/e9d1b5013f2dc9c52cae10aad65ac9ea0fc2e693",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ReaderContent.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ReaderContent.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/e9d1b5013f2dc9c52cae10aad65ac9ea0fc2e693",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ReaderContent.tsx"
+    }
+  },
+  {
+    "name": "ReadingRuler.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ReadingRuler.tsx",
+    "sha": "948282443c08468472ab9d00bd44e01ca69a98ae",
+    "size": 41614,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ReadingRuler.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ReadingRuler.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/948282443c08468472ab9d00bd44e01ca69a98ae",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ReadingRuler.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ReadingRuler.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/948282443c08468472ab9d00bd44e01ca69a98ae",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ReadingRuler.tsx"
+    }
+  },
+  {
+    "name": "Ribbon.tsx",
+    "path": "apps/readest-app/src/app/reader/components/Ribbon.tsx",
+    "sha": "cf8055b0126ab582ddd24f2af8ef9358e831188b",
+    "size": 1001,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/Ribbon.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/Ribbon.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/cf8055b0126ab582ddd24f2af8ef9358e831188b",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/Ribbon.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/Ribbon.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/cf8055b0126ab582ddd24f2af8ef9358e831188b",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/Ribbon.tsx"
+    }
+  },
+  {
+    "name": "SectionInfo.tsx",
+    "path": "apps/readest-app/src/app/reader/components/SectionInfo.tsx",
+    "sha": "7cc4938c8be3506dbf9ed44a2ca09ba60cd04380",
+    "size": 3875,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SectionInfo.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SectionInfo.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/7cc4938c8be3506dbf9ed44a2ca09ba60cd04380",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/SectionInfo.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SectionInfo.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/7cc4938c8be3506dbf9ed44a2ca09ba60cd04380",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SectionInfo.tsx"
+    }
+  },
+  {
+    "name": "SettingsToggler.tsx",
+    "path": "apps/readest-app/src/app/reader/components/SettingsToggler.tsx",
+    "sha": "70da78d50f7b08d4daf0eaca06648a6e09e240d3",
+    "size": 999,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SettingsToggler.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SettingsToggler.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/70da78d50f7b08d4daf0eaca06648a6e09e240d3",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/SettingsToggler.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SettingsToggler.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/70da78d50f7b08d4daf0eaca06648a6e09e240d3",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SettingsToggler.tsx"
+    }
+  },
+  {
+    "name": "SidebarToggler.tsx",
+    "path": "apps/readest-app/src/app/reader/components/SidebarToggler.tsx",
+    "sha": "98a3b2a89b1f1c0a215c3fb7374b8d8594a782a1",
+    "size": 1087,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SidebarToggler.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SidebarToggler.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/98a3b2a89b1f1c0a215c3fb7374b8d8594a782a1",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/SidebarToggler.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SidebarToggler.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/98a3b2a89b1f1c0a215c3fb7374b8d8594a782a1",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SidebarToggler.tsx"
+    }
+  },
+  {
+    "name": "StatusInfo.tsx",
+    "path": "apps/readest-app/src/app/reader/components/StatusInfo.tsx",
+    "sha": "2f3534d17dac1738aa55cdc9d3cb197a8f3ecfc1",
+    "size": 2517,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/StatusInfo.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/StatusInfo.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/2f3534d17dac1738aa55cdc9d3cb197a8f3ecfc1",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/StatusInfo.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/StatusInfo.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/2f3534d17dac1738aa55cdc9d3cb197a8f3ecfc1",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/StatusInfo.tsx"
+    }
+  },
+  {
+    "name": "SyncInfoDialog.tsx",
+    "path": "apps/readest-app/src/app/reader/components/SyncInfoDialog.tsx",
+    "sha": "877066c32e0afabe251a8f738e5a9b385e5e8513",
+    "size": 2181,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SyncInfoDialog.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SyncInfoDialog.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/877066c32e0afabe251a8f738e5a9b385e5e8513",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/SyncInfoDialog.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/SyncInfoDialog.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/877066c32e0afabe251a8f738e5a9b385e5e8513",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/SyncInfoDialog.tsx"
+    }
+  },
+  {
+    "name": "TableViewer.tsx",
+    "path": "apps/readest-app/src/app/reader/components/TableViewer.tsx",
+    "sha": "e72b8d8834bb58ef84787ee21ed577ce633d8fd3",
+    "size": 7206,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/TableViewer.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/TableViewer.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/e72b8d8834bb58ef84787ee21ed577ce633d8fd3",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/TableViewer.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/TableViewer.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/e72b8d8834bb58ef84787ee21ed577ce633d8fd3",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/TableViewer.tsx"
+    }
+  },
+  {
+    "name": "TranslationToggler.tsx",
+    "path": "apps/readest-app/src/app/reader/components/TranslationToggler.tsx",
+    "sha": "18dc2a338e86f70a6e874b1deb3347c3267ce0e7",
+    "size": 2546,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/TranslationToggler.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/TranslationToggler.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/18dc2a338e86f70a6e874b1deb3347c3267ce0e7",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/TranslationToggler.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/TranslationToggler.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/18dc2a338e86f70a6e874b1deb3347c3267ce0e7",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/TranslationToggler.tsx"
+    }
+  },
+  {
+    "name": "ViewMenu.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ViewMenu.tsx",
+    "sha": "4ded805f3a38f6505c4060942ab69eba4afa0dcb",
+    "size": 14180,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ViewMenu.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ViewMenu.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/4ded805f3a38f6505c4060942ab69eba4afa0dcb",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ViewMenu.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ViewMenu.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/4ded805f3a38f6505c4060942ab69eba4afa0dcb",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ViewMenu.tsx"
+    }
+  },
+  {
+    "name": "ZoomControls.tsx",
+    "path": "apps/readest-app/src/app/reader/components/ZoomControls.tsx",
+    "sha": "a71e3bdb618925a173bee08d18179d91435b9647",
+    "size": 2212,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ZoomControls.tsx?ref=main",
+    "html_url": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ZoomControls.tsx",
+    "git_url": "https://api.github.com/repos/readest/readest/git/blobs/a71e3bdb618925a173bee08d18179d91435b9647",
+    "download_url": "https://raw.githubusercontent.com/readest/readest/main/apps/readest-app/src/app/reader/components/ZoomControls.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/ZoomControls.tsx?ref=main",
+      "git": "https://api.github.com/repos/readest/readest/git/blobs/a71e3bdb618925a173bee08d18179d91435b9647",
+      "html": "https://github.com/readest/readest/blob/main/apps/readest-app/src/app/reader/components/ZoomControls.tsx"
+    }
+  },
+  {
+    "name": "annotator",
+    "path": "apps/readest-app/src/app/reader/components/annotator",
+    "sha": "dcd959effdf070acaa3edf1d1d6a6592b1a3a859",
+    "size": 0,
+    "url": "https://api.github.com/repos/readest/readest/contents/apps/readest-app/src/app/reader/components/annotator?ref=main",
+    "html_url": "https://github.com/readest/readest/tree/main/apps/readest-app/src/app/reader/components/annotator",
+    "git_url": "https://api.github.com/repos/readest/readest/git/trees/dcd959effdf070acaa3edf1d1d6a6592b1a3a859",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/readest/readest/contents/apps/readest-
+
+[… truncated 5959 chars …]

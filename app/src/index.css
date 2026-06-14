@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Page turn animations */
+@keyframes reader-slide-in-right {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes reader-slide-out-left {
+  from { transform: translateX(0); opacity: 1; }
+  to   { transform: translateX(-100%); opacity: 0; }
+}
+
+@keyframes reader-slide-in-left {
+  from { transform: translateX(-100%); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes reader-slide-out-right {
+  from { transform: translateX(0); opacity: 1; }
+  to   { transform: translateX(100%); opacity: 0; }
+}
+
+@keyframes reader-cover-in {
+  from { transform: translateX(30px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes reader-cover-out {
+  from { transform: translateX(0); opacity: 1; }
+  to   { transform: translateX(-30px); opacity: 0; }
+}
+
+.page-animate-next {
+  animation: reader-slide-in-right 0.3s ease-out;
+}
+
+.page-animate-prev {
+  animation: reader-slide-in-left 0.3s ease-out;
+}
+
+.page-animate-cover-next {
+  animation: reader-cover-in 0.25s ease-out;
+}
+
+.page-animate-cover-prev {
+  animation: reader-cover-in 0.25s ease-out;
+}
+
+@keyframes reader-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.page-animate-fade-next {
+  animation: reader-fade-in 0.2s ease-out;
+}
+
+.page-animate-fade-prev {
+  animation: reader-fade-in 0.2s ease-out;
+}
+
+/* === Page Curl 翻页 === */
+@keyframes reader-curl-in-next {
+  from { transform: perspective(1200px) rotateY(-12deg) translateX(40px); opacity: 0.4; }
+  to   { transform: perspective(1200px) rotateY(0deg) translateX(0); opacity: 1; }
+}
+@keyframes reader-curl-in-prev {
+  from { transform: perspective(1200px) rotateY(12deg) translateX(-40px); opacity: 0.4; }
+  to   { transform: perspective(1200px) rotateY(0deg) translateX(0); opacity: 1; }
+}
+.page-animate-curl-next {
+  animation: reader-curl-in-next 0.4s ease-out;
+  transform-origin: right center;
+}
+.page-animate-curl-prev {
+  animation: reader-curl-in-prev 0.4s ease-out;
+  transform-origin: left center;
+}
+
+/* === Smooth Push 平移 === */
+@keyframes reader-push-in-next {
+  from { transform: translateX(40px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+@keyframes reader-push-in-prev {
+  from { transform: translateX(-40px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+.page-animate-push-next {
+  animation: reader-push-in-next 0.3s ease-out;
+}
+.page-animate-push-prev {
+  animation: reader-push-in-prev 0.3s ease-out;
+}
+
+/* === Gentle Zoom 缩放 === */
+@keyframes reader-zoom-in {
+  from { transform: scale(0.93); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+.page-animate-zoom-next {
+  animation: reader-zoom-in 0.3s ease-out;
+}
+.page-animate-zoom-prev {
+  animation: reader-zoom-in 0.3s ease-out;
+}
+
+/* Vertical writing mode support */
+.writing-mode-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.writing-mode-vertical-lr {
+  writing-mode: vertical-lr;
+  text-orientation: mixed;
+}
+
+/* Force correct SVG annotation rendering.
+   marks-pane's Underline creates a <rect> (invisible click-target) + <line>
+   (visible underline). The <rect> MUST inherit its stroke color from the parent
+   <g> to act as the underline — BUT the line already handles that.
+   Ensure the rect stays invisible and the line inherits the colored stroke. */
+.epubjs-ul > rect {
+  fill: none !important;
+  stroke: none !important;
+  pointer-events: auto;
+}
+.epubjs-ul > line {
+  stroke-linecap: square;
+  stroke: inherit;
+}
