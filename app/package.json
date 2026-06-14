@@ -42,7 +42,7 @@
       "dist-electron/**/*"
     ],
     "win": {
-      "icon": "public/icon-removebg-preview.png",
+      "icon": "public/icon.jpg",
       "target": [
         {
           "target": "nsis",
